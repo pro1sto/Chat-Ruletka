@@ -17,7 +17,7 @@ from aiogram.types import (
 
 # -------------------- CONFIG --------------------
 BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
-ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))  # Telegram ID администратора
+ADMIN_ID = int(os.getenv("ADMIN_ID", "994444870"))  # Telegram ID администратора
 DB_PATH = Path(__file__).with_name("loveroulette.db")
 
 if not BOT_TOKEN:
